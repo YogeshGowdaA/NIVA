@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+SpeechRecognition
+google-cloud-texttospeech
+google-generativeai
+pydub
+gTTS
+python-dotenv

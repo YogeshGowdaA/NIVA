@@ -1,0 +1,30 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Generated audio
+temp_audio.webm
+temp_converted.wav
+static/temp_response.mp3
+static/response*.mp3
+
+# Operating system
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
